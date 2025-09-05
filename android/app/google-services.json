@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "183746612013",
+    "project_id": "woman-store-46b40",
+    "storage_bucket": "woman-store-46b40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183746612013:android:2b0882226fbbcf437121a4",
+        "android_client_info": {
+          "package_name": "com.example.ecommerceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp4haXP3MDxMUUBbQyQardnbm0px_7OMA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
